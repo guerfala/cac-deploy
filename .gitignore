@@ -1,0 +1,5 @@
+.env
+*.sql
+cac-backend/
+cac-website/
+cac-admin/
